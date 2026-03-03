@@ -1,0 +1,41 @@
+# Ruby / Rails
+backend/log/
+backend/tmp/
+backend/vendor/bundle/
+backend/.bundle/
+*.gem
+
+# Node.js / Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+
+# Dependencies
+node_modules/
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Coverage
+backend/coverage/
+frontend/coverage/
+
+# Playwright
+frontend/test-results/
+frontend/playwright-report/
+frontend/blob-report/
+
+# Docker volumes (managed by compose)
+postgres_data/
